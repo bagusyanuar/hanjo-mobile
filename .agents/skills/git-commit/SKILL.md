@@ -60,8 +60,21 @@ flutter test
 ```
 Do not commit broken formatting, analyzer errors, or failing tests unless the user explicitly asks for a WIP commit.
 
-### 3. Draft & Confirm Commit Message
-Present the list of files to be committed and the proposed commit message to the user for confirmation (unless the user already asked to commit directly without preview).
+### 3. Draft & Confirm Commit Message (Mandatory `y/n`)
+**Always** present the list of files to be committed and the proposed commit message to the user first, and ask for explicit **`y/n` confirmation** before running `git add` / `git commit` — even if the user already asked to commit.
+
+```text
+Files to commit:
+- <file1>
+- <file2>
+
+Proposed commit message:
+<subject>
+
+<body>
+
+Proceed with this commit? (y/n)
+```
 
 ### 4. Stage & Commit
 Stage the intended files explicitly (avoid blind `git add -A` if unrelated untracked files exist) and commit:
