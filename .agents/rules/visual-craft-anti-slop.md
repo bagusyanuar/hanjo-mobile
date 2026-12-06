@@ -13,7 +13,7 @@ Guidelines to keep `hanjo_mobile` UI distinct, tactile, fast for cashiers, and f
 - **Always-Visible Sync & Shift Status**: Keep a subtle, unambiguous pill in the header showing online/offline + pending sync count without blocking cashier flow.
 
 ## 3. Coffee Shop POS Palette & Typography
-- **Semantic POS Accents** (paired with Espresso primary `#6F4E37`):
+- **Semantic POS Accents** (paired with Vibrant Orange primary `#FF7F00` & soft tint `#FFF3E6`):
   - Paid / Synced / Active Shift: Emerald (`Color(0xFF10B981)` / `Color(0xFF059669)`)
   - Pending Sync / Open Bill / Hold: Amber (`Color(0xFFF59E0B)` / `Color(0xFFD97706)`)
   - Void / Failed Sync / Out of Stock: Coral Red (`Color(0xFFEF4444)`)

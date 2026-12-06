@@ -3,10 +3,11 @@ import 'package:material_ui/material_ui.dart';
 
 /// Brand and semantic POS color tokens for hanjo_mobile.
 abstract final class AppColors {
-  static const Color brandPrimary = Color(0xFF6F4E37);
-  static const Color brandPrimaryDark = Color(0xFFC89F7B);
-  static const Color brandPrimaryContainerDark = Color(0xFF4A3222);
-  static const Color brandOnPrimaryContainerDark = Color(0xFFF5E6D8);
+  static const Color brandPrimary = Color(0xFFFF7F00);
+  static const Color brandPrimaryTint = Color(0xFFFFF3E6);
+  static const Color brandPrimaryDark = Color(0xFFFF9A33);
+  static const Color brandPrimaryContainerDark = Color(0xFF4D2600);
+  static const Color brandOnPrimaryContainerDark = Color(0xFFFFE5CC);
 
   // Semantic POS accents
   static const Color syncedEmerald = Color(0xFF10B981);
@@ -20,7 +21,7 @@ abstract final class AppTheme {
     final colorScheme = ColorScheme.fromSeed(
       seedColor: AppColors.brandPrimary,
       brightness: Brightness.light,
-    ).copyWith(primary: AppColors.brandPrimary);
+    ).copyWith(primary: AppColors.brandPrimary, onPrimary: Colors.white);
 
     return _buildTheme(colorScheme);
   }
@@ -32,7 +33,7 @@ abstract final class AppTheme {
           brightness: Brightness.dark,
         ).copyWith(
           primary: AppColors.brandPrimaryDark,
-          onPrimary: const Color(0xFF2B1B10),
+          onPrimary: const Color(0xFF2B1600),
           primaryContainer: AppColors.brandPrimaryContainerDark,
           onPrimaryContainer: AppColors.brandOnPrimaryContainerDark,
         );

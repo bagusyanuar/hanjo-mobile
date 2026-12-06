@@ -18,6 +18,7 @@ Aplikasi **Point of Sale (POS) Coffee Shop** berbasis Flutter dengan arsitektur 
   - `dio` (`^5.11.1`) untuk komunikasi API & sinkronisasi ke `hanjo-erp`
   - `material_ui` (`^1.1.0`) dengan Material 3 theming (`AppTheme.light` / `AppTheme.dark`)
   - `google_fonts` (`^9.0.0`) & `lucide_icons_flutter` (`^4.0.5`)
+  - `widgetbook` (`^3.25.0`, dev) untuk preview komponen UI reusable
 - **Panduan Pengembangan**: Lihat [AGENTS.md](AGENTS.md) dan aturan detail di `.agents/rules/`.
 
 ## Struktur Direktori Utama
@@ -34,6 +35,8 @@ lib/
     widgets/                   # Komponen UI reusable (prefix H, mis. HButton)
   features/                    # Modul fitur (domain, data, presentation)
   main.dart                    # Entry point (ProviderScope + HanjoPosApp)
+widgetbook/
+  main.dart                    # Entrypoint Widgetbook untuk preview komponen UI
 test/                          # Unit & widget tests (mirror struktur lib/)
 .agents/
   rules/                       # Standar arsitektur, UI/UX, keamanan, testing
@@ -83,6 +86,18 @@ flutter run
 - **`r`** → **Hot Reload** (update perubahan UI cepat tanpa reset state)
 - **`R`** → **Hot Restart** (ulang aplikasi dari `main()`)
 - **`q`** → **Quit** (hentikan sesi `flutter run`)
+
+## Preview Komponen Reusable (Widgetbook)
+
+Project ini menggunakan **Widgetbook** untuk preview dan pengujian visual komponen UI secara terisolasi, lengkap dengan toggle **Light/Dark theme** dan **Text Scale**.
+
+```zsh
+# Jalankan di perangkat Android / emulator aktif
+flutter run -t widgetbook/main.dart
+
+# Atau jalankan di Chrome (jika tersedia)
+flutter run -t widgetbook/main.dart -d chrome
+```
 
 ## Verifikasi & Testing
 
