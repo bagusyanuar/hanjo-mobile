@@ -9,9 +9,11 @@ import 'h_button_story.dart';
 import 'h_checkbox_story.dart';
 import 'h_chip_story.dart';
 import 'h_confirm_dialog_story.dart';
+import 'h_dialog_story.dart';
 import 'h_password_field_story.dart';
 import 'h_quantity_stepper_story.dart';
 import 'h_radio_story.dart';
+import 'h_skeleton_story.dart';
 import 'h_switch_story.dart';
 import 'h_toast_story.dart';
 import 'h_text_field_story.dart';
@@ -25,9 +27,11 @@ final WidgetbookFolder sharedWidgetsFolder = WidgetbookFolder(
     hCheckboxStory,
     hChipStory,
     hConfirmDialogStory,
+    hDialogStory,
     hPasswordFieldStory,
     hQuantityStepperStory,
     hRadioStory,
+    hSkeletonStory,
     hSwitchStory,
     hToastStory,
     hTextFieldStory,

@@ -24,6 +24,7 @@ final WidgetbookComponent hConfirmDialogStory = WidgetbookComponent(
                   onPressed: () async {
                     final confirmed = await HConfirmDialog.show(
                       context,
+                      useRootNavigator: false,
                       title: 'Close Shift #04?',
                       message: 'Pastikan seluruh uang tunai di laci sudah dihitung sebelum menutup shift.',
                       confirmLabel: 'Close Shift',
@@ -40,6 +41,7 @@ final WidgetbookComponent hConfirmDialogStory = WidgetbookComponent(
                   onPressed: () async {
                     final confirmed = await HConfirmDialog.show(
                       context,
+                      useRootNavigator: false,
                       title: 'Clear Cart?',
                       message: '3 item di keranjang saat ini akan dihapus dan tidak dapat dikembalikan.',
                       confirmLabel: 'Clear Cart',
@@ -61,6 +63,7 @@ final WidgetbookComponent hConfirmDialogStory = WidgetbookComponent(
                   onPressed: () async {
                     final confirmed = await HConfirmDialog.show(
                       context,
+                      useRootNavigator: false,
                       title: 'Void Order #2140?',
                       message: 'Transaksi yang sudah dibatalkan akan dicatat sebagai void di laporan shift.',
                       confirmLabel: 'Void Order',

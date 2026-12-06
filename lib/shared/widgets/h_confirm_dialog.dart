@@ -47,10 +47,12 @@ class HConfirmDialog extends StatelessWidget {
     HConfirmDialogTone tone = HConfirmDialogTone.primary,
     IconData? icon,
     bool barrierDismissible = true,
+    bool useRootNavigator = true,
   }) async {
     final result = await showDialog<bool>(
       context: context,
       barrierDismissible: barrierDismissible,
+      useRootNavigator: useRootNavigator,
       builder: (dialogContext) => HConfirmDialog(
         title: title,
         message: message,
